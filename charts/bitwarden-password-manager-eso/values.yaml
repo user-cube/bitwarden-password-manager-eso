@@ -63,7 +63,7 @@ sync:
   timeoutSeconds: 30
   image:
     repository: curlimages/curl
-    tag: 8.23.0
+    tag: 8.24.0
   resources:
     limits:
       cpu: 50m
